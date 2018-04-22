@@ -8,8 +8,8 @@ src/main/resouces
 
 有时候有些配置文件通常与.java文件一起放在src/main/java目录（如mybatis映射文件）。有的时候还希望把其他目录中的资源也复制到classes目录中。这些情况下就需要在Pom.xml文件中
 `<resource>
-                <directory>src/main/java</directory>
-                <includes>
-                    <include>**/*.xml</include>
-                </includes>
-            </resource>`
+     <directory>src/main/java</directory>
+      <includes>
+       <include>**/*.xml</include>
+       </includes>
+   </resource>`
