@@ -14,4 +14,12 @@ src/main/resouces
 <include>**/*.xml</include>
 </includes>
 </resource>`
+
+注意：如果resouces目录下有xml文件，下面代码不要再pom.xml中配置，会出现错误
+`<resource>
+<directory>src/main/resouces</directory>
+<includes>
+<include>**/*.xml</include>
+</includes>
+</resource>`
      
